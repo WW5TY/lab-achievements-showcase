@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="澄明智能感知实验室课程演示网站，展示研究方向、课程演示成果、团队与活动。"
+    />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:; base-uri 'self'; form-action 'none'" />
+    <meta name="theme-color" content="#0b1938" />
+    <title>澄明智能感知实验室 | 课程演示站</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳到主要内容</a>
+
+    <header class="site-header" data-header>
+      <div class="nav-shell">
+        <a class="brand" href="#top" aria-label="澄明智能感知实验室首页">
+          <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M8 29 20 10l7 11 12-7-12 23-7-11z" />
+            <circle cx="36" cy="11" r="4" />
+          </svg>
+          <span>
+            <strong>澄明实验室</strong>
+            <small>CLARITY LAB</small>
+          </span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-menu-toggle>
+          <span class="sr-only">打开导航菜单</span>
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav id="primary-nav" class="primary-nav" aria-label="主导航" data-navigation>
+          <a href="#about">关于我们</a>
+          <a href="#directions">研究方向</a>
+          <a href="#achievements">成果展示</a>
+          <a href="#team">团队成员</a>
+          <a href="#updates">活动动态</a>
+          <a class="nav-cta" href="#contact">合作与访问</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section id="top" class="hero" aria-labelledby="hero-title">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="orb orb-one" aria-hidden="true"></div>
+        <div class="orb orb-two" aria-hidden="true"></div>
+        <div class="hero-shell">
+          <div class="hero-copy">
+            <p class="eyebrow"><span></span> 课程项目演示站 · 静态展示类</p>
+            <h1 id="hero-title">让智能感知<br /><em>更接近真实世界</em></h1>
+            <p class="hero-lede">
+              澄明智能感知实验室以“看见、理解、共创”为教学演示主线，呈现面向视觉感知、人机协作与可信数据的研究设想与项目原型。
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#achievements">浏览演示成果</a>
+              <a class="text-link" href="#about">了解实验室定位</a>
+            </div>
+          </div>
+
+          <aside class="hero-panel" aria-label="实验室展示概览">
+            <p class="panel-label">DEMONSTRATION FOCUS</p>
+            <div class="signal-visual" aria-hidden="true">
+              <span class="signal-ring ring-a"></span>
+              <span class="signal-ring ring-b"></span>
+              <span class="signal-ring ring-c"></span>
+              <span class="signal-point point-a"></span>
+              <span class="signal-point point-b"></span>
+              <span class="signal-point point-c"></span>
+              <span class="signal-line line-a"></span>
+              <span class="signal-line line-b"></span>
+            </div>
+            <dl class="focus-list">
+              <div><dt>01</dt><dd>标准化前端实现</dd></div>
+              <div><dt>02</dt><dd>可访问展示体验</dd></div>
+              <div><dt>03</dt><dd>内容合规演示</dd></div>
+            </dl>
+          </aside>
+        </div>
+        <div class="scroll-cue" aria-hidden="true"><span></span>向下探索</div>
+      </section>
+
+      <section id="about" class="section section-about" aria-labelledby="about-title">
+        <div class="section-shell split-layout">
+          <div class="section-heading">
+            <p class="eyebrow dark"><span></span> ABOUT THE LAB</p>
+            <h2 id="about-title">从感知问题出发，<br />以人作为尺度。</h2>
+          </div>
+          <div class="about-copy">
+            <p>
+              本站模拟一个面向跨学科探索的科研团队展示空间。我们将研究方向、项目过程与开放协作方式组织为清晰的叙事，让访客快速理解“研究什么、怎样推进、如何参与”。
+            </p>
+            <p>
+              为遵循内容合规要求，页面中的成果、成员、时间与数据均为教学展示示例；所有视觉元素均由 CSS 和内联 SVG 构成，不引入版权来源不明的图片或第三方跟踪服务。
+            </p>
+            <a class="inline-link" href="#directions">查看三项研究方向</a>
+          </div>
+        </div>
+        <div class="section-shell principle-grid" aria-label="实验室展示原则">
+          <article>
+            <span class="principle-index">A</span>
+            <h3>问题导向</h3>
+            <p>将复杂研究主题转化为可阅读、可追溯的展示单元。</p>
+          </article>
+          <article>
+            <span class="principle-index">B</span>
+            <h3>开放协作</h3>
+            <p>用明确的角色、流程与资料入口呈现合作可能性。</p>
+          </article>
+          <article>
+            <span class="principle-index">C</span>
+            <h3>可信表达</h3>
+            <p>区分演示设定与真实信息，避免夸大研究结论。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="directions" class="section section-directions" aria-labelledby="directions-title">
+        <div class="section-shell">
+          <div class="section-heading row-heading">
+            <div>
+              <p class="eyebrow"><span></span> RESEARCH DIRECTIONS</p>
+              <h2 id="directions-title">三条研究路径，<br />一个协同视角。</h2>
+            </div>
+            <p class="section-intro">每项方向都以课程演示的方式描述研究问题与展示重点，不构成真实科研项目公告。</p>
+          </div>
+          <div class="direction-grid">
+            <article class="direction-card direction-vision">
+              <div class="direction-art" aria-hidden="true"><i></i><i></i><i></i></div>
+              <p class="card-kicker">01 / VISION</p>
+              <h3>视觉感知</h3>
+              <p>探索复杂场景中的结构化观察方式，让图像信息更容易被理解与解释。</p>
+              <ul><li>场景理解</li><li>多模态表达</li><li>可视化叙事</li></ul>
+            </article>
+            <article class="direction-card direction-human">
+              <div class="direction-art" aria-hidden="true"><i></i><i></i><i></i></div>
+              <p class="card-kicker">02 / HUMAN</p>
+              <h3>人机协作</h3>
+              <p>关注工具如何为人的判断与创造提供透明、克制、可控制的支持。</p>
+              <ul><li>交互反馈</li><li>协同决策</li><li>包容性体验</li></ul>
+            </article>
+            <article class="direction-card direction-data">
+              <div class="direction-art" aria-hidden="true"><i></i><i></i><i></i></div>
+              <p class="card-kicker">03 / TRUST</p>
+              <h3>可信数据</h3>
+              <p>从采集、标注到呈现，强调数据的边界、语境与可复核性。</p>
+              <ul><li>数据治理</li><li>隐私意识</li><li>责任表达</li></ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="achievements" class="section section-achievements" aria-labelledby="achievements-title">
+        <div class="section-shell">
+          <div class="section-heading row-heading">
+            <div>
+              <p class="eyebrow dark"><span></span> SHOWCASE ARCHIVE</p>
+              <h2 id="achievements-title">成果不是终点，<br />而是可讨论的过程。</h2>
+            </div>
+            <p class="section-intro">以下六项均为课程演示成果卡。使用筛选器可以查看不同方向的展示内容，点击卡片可阅读示例详情。</p>
+          </div>
+
+          <div class="filter-bar" role="toolbar" aria-label="按研究方向筛选成果">
+            <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">全部展示</button>
+            <button class="filter-chip" type="button" data-filter="vision" aria-pressed="false">视觉感知</button>
+            <button class="filter-chip" type="button" data-filter="human" aria-pressed="false">人机协作</button>
+            <button class="filter-chip" type="button" data-filter="data" aria-pressed="false">可信数据</button>
+          </div>
+
+          <div class="achievement-grid" data-achievement-grid>
+            <article class="achievement-card" data-category="vision" data-achievement="field-notes">
+              <div class="achievement-visual visual-field" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div class="achievement-content"><p>视觉感知 · 演示项目</p><h3>场域观察笔记</h3><span>研究对象的层次化可视表达</span></div>
+              <button class="card-open" type="button" aria-label="查看场域观察笔记详情">查看详情</button>
+            </article>
+            <article class="achievement-card" data-category="human" data-achievement="co-dialogue">
+              <div class="achievement-visual visual-dialogue" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div class="achievement-content"><p>人机协作 · 演示项目</p><h3>共创对话板</h3><span>面向讨论过程的可解释交互原型</span></div>
+              <button class="card-open" type="button" aria-label="查看共创对话板详情">查看详情</button>
+            </article>
+            <article class="achievement-card" data-category="data" data-achievement="data-trace">
+              <div class="achievement-visual visual-trace" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div class="achievement-content"><p>可信数据 · 演示项目</p><h3>数据来源轨迹</h3><span>为演示样例补充语境与使用边界</span></div>
+              <button class="card-open" type="button" aria-label="查看数据来源轨迹详情">查看详情</button>
+            </article>
+            <article class="achievement-card" data-category="vision" data-achievement="motion-atlas">
+              <div class="achievement-visual visual-atlas" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div class="achievement-content"><p>视觉感知 · 演示项目</p><h3>动态语义图谱</h3><span>将观察线索组织为可探索的视图</span></div>
+              <button class="card-open" type="button" aria-label="查看动态语义图谱详情">查看详情</button>
+            </article>
+            <article class="achievement-card" data-category="human" data-achievement="inclusive-kit">
+              <div class="achievement-visual visual-kit" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div class="achievement-content"><p>人机协作 · 演示项目</p><h3>包容性体验工具包</h3><span>以多种感知方式审视交互信息</span></div>
+              <button class="card-open" type="button" aria-label="查看包容性体验工具包详情">查看详情</button>
+            </article>
+            <article class="achievement-card" data-category="data" data-achievement="review-ledger">
+              <div class="achievement-visual visual-ledger" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div class="achievement-content"><p>可信数据 · 演示项目</p><h3>审阅记录页</h3><span>展示数据处理决策的可复核线索</span></div>
+              <button class="card-open" type="button" aria-label="查看审阅记录页详情">查看详情</button>
+            </article>
+          </div>
+          <p class="filter-status" role="status" aria-live="polite" data-filter-status>正在展示全部 6 项课程演示成果。</p>
+        </div>
+      </section>
+
+      <section class="section section-process" aria-labelledby="process-title">
+        <div class="section-shell process-layout">
+          <div class="process-copy">
+            <p class="eyebrow"><span></span> HOW WE WORK</p>
+            <h2 id="process-title">把研究过程<br />也设计成可见的部分。</h2>
+            <p>从问题定义到复盘归档，每一阶段都保留必要的语境信息。页面以时间线的形式呈现示例流程，便于访客理解成果从何而来。</p>
+          </div>
+          <ol class="process-list">
+            <li><span>01</span><div><h3>提出问题</h3><p>明确观察对象、使用情境与不可触碰的边界。</p></div></li>
+            <li><span>02</span><div><h3>建立原型</h3><p>使用低风险的演示数据验证信息结构与交互路径。</p></div></li>
+            <li><span>03</span><div><h3>开放讨论</h3><p>邀请不同角色审阅表达方式，记录反馈与修订理由。</p></div></li>
+            <li><span>04</span><div><h3>整理归档</h3><p>将可复用的设计经验、局限与后续问题留给下一次探索。</p></div></li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="team" class="section section-team" aria-labelledby="team-title">
+        <div class="section-shell">
+          <div class="section-heading row-heading">
+            <div>
+              <p class="eyebrow dark"><span></span> TEAM ROLES</p>
+              <h2 id="team-title">多种视角，<br />共同完成一次观察。</h2>
+            </div>
+            <p class="section-intro">团队卡片使用中性角色占位，不展示真实人员、联系方式或履历信息。</p>
+          </div>
+          <div class="team-grid">
+            <article class="member-card"><div class="member-avatar avatar-a" aria-hidden="true">A</div><p>研究成员 A</p><h3>视觉表达与信息组织</h3><span>课程演示角色</span></article>
+            <article class="member-card"><div class="member-avatar avatar-b" aria-hidden="true">B</div><p>研究成员 B</p><h3>交互体验与无障碍</h3><span>课程演示角色</span></article>
+            <article class="member-card"><div class="member-avatar avatar-c" aria-hidden="true">C</div><p>研究成员 C</p><h3>数据语境与内容审阅</h3><span>课程演示角色</span></article>
+            <article class="member-card"><div class="member-avatar avatar-d" aria-hidden="true">D</div><p>研究成员 D</p><h3>前端实现与部署测试</h3><span>课程演示角色</span></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="updates" class="section section-updates" aria-labelledby="updates-title">
+        <div class="section-shell">
+          <div class="update-heading"><p class="eyebrow"><span></span> DEMO UPDATES</p><h2 id="updates-title">活动与资源</h2></div>
+          <div class="update-list">
+            <article><time datetime="2026-01">示例 · 01</time><div><p>课程演示活动</p><h3>用低保真原型讨论“看见”意味着什么</h3></div><span class="update-tag">工作坊</span></article>
+            <article><time datetime="2026-02">示例 · 02</time><div><p>示例资料</p><h3>静态展示站的内容审阅与可访问性检查清单</h3></div><span class="update-tag">资源</span></article>
+            <article><time datetime="2026-03">示例 · 03</time><div><p>课程演示活动</p><h3>跨浏览器测试中的视觉回归记录方法</h3></div><span class="update-tag">分享</span></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section section-contact" aria-labelledby="contact-title">
+        <div class="section-shell contact-shell">
+          <div>
+            <p class="eyebrow"><span></span> COLLABORATE</p>
+            <h2 id="contact-title">为下一次探索<br />预留一个入口。</h2>
+          </div>
+          <div class="contact-copy">
+            <p>这是一个前端课程演示站，不配置真实联络方式或收集表单。若用于真实实验室，请替换为经授权的公开联系信息，并完成内容与隐私审阅。</p>
+            <a class="button button-light" href="#top">返回页面顶部</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-shell"><div class="footer-brand"><strong>澄明智能感知实验室</strong><span>CLARITY INTELLIGENT PERCEPTION LAB</span></div><p>课程项目演示。人物、项目、成果、活动与数据均为虚构示例，不代表真实科研信息。</p><span>© <span data-current-year></span> Course Demonstration</span></div>
+    </footer>
+
+    <button class="back-to-top" type="button" aria-label="返回页面顶部" data-back-to-top>顶部</button>
+
+    <div class="modal" data-modal hidden>
+      <div class="modal-backdrop" data-modal-close></div>
+      <section class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-description" tabindex="-1">
+        <button class="modal-close" type="button" aria-label="关闭详情弹窗" data-modal-close>×</button>
+        <p class="modal-kicker" data-modal-category>课程演示项目</p>
+        <h2 id="modal-title" data-modal-title>成果详情</h2>
+        <p id="modal-description" data-modal-description></p>
+        <dl class="modal-meta"><div><dt>展示阶段</dt><dd data-modal-stage></dd></div><div><dt>关键词</dt><dd data-modal-tags></dd></div></dl>
+        <p class="modal-note">本条内容为课程演示设定，不构成实际研究成果或公开承诺。</p>
+      </section>
+    </div>
+
+    <script src="assets/js/app.js" defer></script>
+  </body>
+</html>
